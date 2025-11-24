@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Feedback - Student Portal</title>
+ <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+<header>
+  <h1>Submit Feedback</h1>
+  <nav>
+    <ul>
+     <li><a href="index.HTML">Home</a></li>
+      <li><a href="profile.HTML">Profile</a></li>
+      <li><a href="courses.HTML">Course</a></li>
+      <li><a href="grade.HTML">Grades</a></li>
+      <li><a href="feedback.HTML">Feedbacks</a></li>
+      <li><a href="contact.HTML">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <form>
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Enter name"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Feedback Details</legend>
+
+      <label for="rating">Rate this site:</label><br>
+      <select id="rating" name="rating">
+        <option value="excellent">Excellent</option>
+        <option value="good">Good</option>
+        <option value="average">Average</option>
+      </select><br><br>
+
+      <label for="message">Feedback Message:</label><br>
+      <textarea id="message" name="message" rows="5" cols="50" placeholder="Write your feedback here"></textarea><br><br>
+
+      <button type="submit">Submit Feedback</button>
+    </fieldset>
+  </form>
+</main>
+
+<footer>
+  <p>2025 My Student Portal — Created by Aashish Markam</p>
+</footer>
+
+</body>
+</html>
